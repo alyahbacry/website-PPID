@@ -1,0 +1,311 @@
+---
+import {
+  CalendarClock,
+  Zap,
+  Clock,
+  ShieldOff,
+  Search,
+  ArrowUpRight,
+  FileSpreadsheet,
+  FolderOpen,
+  ExternalLink,
+  BarChart3,
+  ArrowRight,
+} from "./icons";
+import { publicInfoCategories } from "../data/site";
+
+const categoryIcons: Record<string, any> = {
+  berkala: CalendarClock,
+  "setiap-saat": Clock,
+  "serta-merta": Zap,
+  dikecualikan: ShieldOff,
+};
+
+const categoryIconColors: Record<string, string> = {
+  berkala: "text-[#68A2A6]",
+  "setiap-saat": "text-[#4D7CAE]",
+  "serta-merta": "text-[#4A76A8]",
+  dikecualikan: "text-[#5682B4]",
+};
+
+const categoryDescriptions: Record<string, string> = {
+  berkala:
+    "Informasi yang wajib disediakan dan diumumkan secara rutin serta berkala kepada masyarakat.",
+  "setiap-saat":
+    "Informasi yang wajib tersedia dan dapat diakses oleh pemohon informasi publik setiap saat.",
+  "serta-merta":
+    "Informasi yang wajib diumumkan segera tanpa penundaan karena menyangkut hajat hidup orang banyak.",
+  dikecualikan:
+    "Informasi yang bersifat rahasia dan tidak dapat diakses publik sesuai ketentuan undang-undang.",
+};
+
+// 4 Tahapan Layanan dengan Tata Letak Zig-Zag (Staggered)
+const processSteps = [
+  {
+    num: "01",
+    title: "Persyaratan &\nIdentitas.",
+    staggered: false,
+    description:
+      "Perorangan melampirkan fotokopi KTP, lembaga menyertakan akta notaris, dan badan usaha melampirkan akta pendirian.",
+  },
+  {
+    num: "02",
+    title: "Saluran &\nPengajuan.",
+    staggered: true,
+    description:
+      "Pengajuan dapat dilakukan secara daring melalui formulir online, tatap muka di Loket ULP BMTI, atau via Email & WhatsApp.",
+  },
+  {
+    num: "03",
+    title: "Jadwal &\nOperasional.",
+    staggered: false,
+    description:
+      "Registrasi pukul 08.00–11.00 WIB. Pelayanan Senin–Kamis pukul 09.00–15.00 WIB dan Jumat pukul 09.00–15.30 WIB.",
+  },
+  {
+    num: "04",
+    title: "Verifikasi &\nLayanan.",
+    staggered: true,
+    description:
+      "Biaya layanan gratis (Rp 0) melalui proses verifikasi PPID. Biaya penggandaan salinan dokumen menjadi beban pemohon.",
+  },
+];
+---
+
+<section id="informasi-publik" class="py-20 sm:py-24 bg-white relative">
+  <div class="container-corporate space-y-16">
+    
+    <!-- Bagian Atas: Klasifikasi Informasi Publik -->
+    <div>
+      <!-- Section Header (Centered seperti Referensi) -->
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+        <p class="text-xs sm:text-sm uppercase tracking-[0.2em] text-[#5D7B97] font-medium">
+          KETERBUKAAN <span class="font-bold text-[#486885]">INFORMASI PUBLIK</span>
+        </p>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-[#123B68] tracking-tight">
+          Klasifikasi Informasi Publik
+        </h2>
+      </div>
+
+      <!-- 4 Official Category Columns (Persis Seperti Referensi Gambar) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 lg:divide-x divide-slate-300/60 mb-14 reveal reveal-delay-1">
+        {
+          publicInfoCategories.map((cat) => {
+            const Icon = categoryIcons[cat.id] || FolderOpen;
+            const iconColor = categoryIconColors[cat.id] || "text-[#4D7CAE]";
+            const description =
+              (cat as any).description ||
+              categoryDescriptions[cat.id] ||
+              `${cat.badge} yang memuat ${cat.items.length} dokumen informasi publik resmi.`;
+
+            return (
+              <div class="group px-6 py-8 lg:py-3 flex flex-col items-center text-center transition-all duration-300">
+                <!-- Ikon Besar Tanpa Kotak di Tengah Atas -->
+                <div class:list={["mb-5 transition-transform duration-300 group-hover:-translate-y-1", iconColor]}>
+                  <Icon class="w-12 h-12 stroke-[1.6]" />
+                </div>
+
+                <!-- Judul Kategori -->
+                <h3 class="text-lg sm:text-[19px] font-semibold text-[#2D3B4E] tracking-tight">
+                  {cat.title}
+                </h3>
+
+                <!-- Deskripsi Singkat 3 Baris Rata Tengah -->
+                <p class="mt-2.5 mb-6 text-xs text-slate-500/90 leading-[1.65] max-w-[225px]">
+                  {description}
+                </p>
+
+                <!-- Tombol Berbingkai Tipis di Bagian Bawah -->
+                <a
+                  href={cat.href}
+                  class="mt-auto inline-flex items-center justify-center px-5 py-2 rounded-[3px] border border-slate-300/90 bg-white hover:bg-white hover:border-[#4D7CAE] text-xs font-medium text-slate-600 hover:text-[#123B68] transition-all duration-200"
+                >
+                  Selengkapnya
+                </a>
+              </div>
+            );
+          })
+        }
+      </div>
+    </div>
+
+    <!-- Bagian Tambahan: Alur & Ketentuan Layanan Informasi -->
+    <div class="pt-4 sm:pt-6">
+      <div
+        id="alur-layanan-box"
+        class="rounded-2xl bg-[#F8FAFC] border border-slate-200/80 shadow-xs px-6 py-12 sm:px-12 sm:py-16"
+      >
+        <div class="text-center max-w-xl mx-auto mb-12 sm:mb-14">
+          <div class="inline-flex items-center justify-center gap-2 mb-2.5 px-3.5 py-1 rounded-full bg-white border border-slate-200/80 shadow-2xs">
+            <span class="w-2 h-2 rounded-full bg-[#5585A6]" />
+            <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-slate-600">
+              Standar Operasional · UU No. 14 Tahun 2008
+            </span>
+          </div>
+          <h3 class="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
+            Alur &amp; Ketentuan Layanan Informasi
+          </h3>
+        </div>
+
+        <div id="process-steps-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+          {
+            processSteps.map((step, index) => (
+              <div
+                data-process-card
+                style={`--card-index: ${index};`}
+                class:list={[
+                  "process-card-item px-4 sm:px-6 lg:px-7 py-6 lg:py-2 border-b sm:border-b-0 lg:border-r last:border-b-0 last:border-r-0 border-slate-200/80 flex flex-col",
+                  step.staggered ? "lg:pt-14 lg:pb-2" : "lg:pt-2 lg:pb-14",
+                ]}
+              >
+                <div class="flex items-center gap-3.5 mb-4">
+                  <div class="w-11 h-11 rounded-full bg-white border border-slate-200/90 shadow-2xs text-[#5585A6] font-extrabold text-sm flex items-center justify-center shrink-0">
+                    {step.num}
+                  </div>
+                  <h4 class="text-sm sm:text-[15px] font-extrabold text-[#0F172A] leading-snug whitespace-pre-line">
+                    {step.title}
+                  </h4>
+                </div>
+
+                <p class="text-xs text-slate-600 leading-relaxed">
+                  {step.description}
+                </p>
+              </div>
+            ))
+          }
+        </div>
+
+        <div class="mt-10 pt-6 border-t border-slate-200/80 flex flex-wrap items-center justify-center gap-3">
+          <a
+            href="/layanan-informasi/prosedur-permintaan-informasi"
+            class="px-4 py-2 rounded-lg bg-[#0F172A] hover:bg-[#5585A6] text-white text-xs font-bold inline-flex items-center gap-1.5 transition-colors shadow-2xs"
+          >
+            <span>Detail Alur Permohonan</span>
+            <ArrowRight class="w-3.5 h-3.5 text-white" />
+          </a>
+
+          <a
+            href="https://docs.google.com/forms/d/1PEU05Fa7wrA5qa7bFhx8fEFlt_bhKKFSKr4wLUehN00/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-4 py-2 rounded-lg bg-white hover:bg-slate-100 text-[#0F172A] border border-slate-200/90 text-xs font-bold inline-flex items-center gap-1.5 transition-colors shadow-2xs"
+          >
+            <span>Formulir Online</span>
+            <ExternalLink class="w-3.5 h-3.5 text-[#5585A6]" />
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<style>
+  /* Kondisi awal card alur sebelum di-scroll */
+  .process-card-item {
+    opacity: 0;
+    transform: translateY(30px);
+    transition:
+      opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+      transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: opacity, transform;
+  }
+
+  /* Saat card masuk ke layar secara berurutan berdasarkan indeks */
+  .process-card-item.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: calc(var(--card-index, 0) * 220ms);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .process-card-item {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+</style>
+
+<script>
+  function initPublicInfoFilter() {
+    const tabBtns = document.querySelectorAll<HTMLButtonElement>("[data-info-tab]");
+    const cards = document.querySelectorAll<HTMLElement>("[data-info-card]");
+    const searchInput = document.getElementById("public-info-filter-input") as HTMLInputElement | null;
+    const emptyEl = document.getElementById("public-info-empty");
+
+    let activeCategory = "all";
+
+    const updateGrid = () => {
+      const query = (searchInput?.value || "").trim().toLowerCase();
+      let visible = 0;
+
+      cards.forEach((card) => {
+        const cat = card.getAttribute("data-category") || "";
+        const text = card.getAttribute("data-title") || "";
+        const matchCat = activeCategory === "all" || cat === activeCategory;
+        const matchText = !query || text.includes(query);
+
+        if (matchCat && matchText) {
+          card.classList.remove("hidden");
+          visible++;
+        } else {
+          card.classList.add("hidden");
+        }
+      });
+
+      if (emptyEl) {
+        emptyEl.classList.toggle("hidden", visible > 0);
+      }
+    };
+
+    tabBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeCategory = btn.getAttribute("data-info-tab") || "all";
+
+        tabBtns.forEach((b) => {
+          const isCurrent = b === btn;
+          b.classList.toggle("bg-[#123B68]", isCurrent);
+          b.classList.toggle("text-white", isCurrent);
+          b.classList.toggle("shadow-xs", isCurrent);
+          b.classList.toggle("text-slate-600", !isCurrent);
+        });
+
+        updateGrid();
+      });
+    });
+
+    searchInput?.addEventListener("input", updateGrid);
+  }
+
+  function initCardSequenceReveal() {
+    const grid = document.getElementById("process-steps-grid");
+    const cards = document.querySelectorAll<HTMLElement>("[data-process-card]");
+    if (!grid || cards.length === 0) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            cards.forEach((card) => card.classList.add("is-visible"));
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      {
+        threshold: 0.2,
+        rootMargin: "0px 0px -50px 0px",
+      }
+    );
+
+    observer.observe(grid);
+  }
+
+  initPublicInfoFilter();
+  initCardSequenceReveal();
+
+  document.addEventListener("astro:after-swap", () => {
+    initPublicInfoFilter();
+    initCardSequenceReveal();
+  });
+</script>
