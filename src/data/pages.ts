@@ -1,15 +1,15 @@
 /**
- * Konten halaman detail PPID BBPPMPV BMTI.
+- Konten halaman detail PPID BBPPMPV BMTI.
  *
- * SELURUH isi file ini disalin dari situs sumber
- * https://bbppmpvbmti.kemendikdasmen.go.id/Ppid/ (dirayapi 11 November 2026).
- * Tidak ada informasi yang dikarang. Halaman yang pada situs sumber
- * kosong / tombolnya tidak bertautan ditandai dengan blok `notice`
- * agar dapat dilengkapi kemudian oleh pengelola.
+- SELURUH isi file ini disalin dari situs sumber
+- https://bbppmpvbmti.kemendikdasmen.go.id/Ppid/ (dirayapi 11 November 2026).
+- Tidak ada informasi yang dikarang. Halaman yang pada situs sumber
+- kosong / tombolnya tidak bertautan ditandai dengan blok `notice`
+- agar dapat dilengkapi kemudian oleh pengelola.
  *
- * Catatan: teks spam (judi online) yang disisipkan pihak tidak bertanggung
- * jawab pada halaman Beranda, Profil, Prosedur Pelayanan, dan Standar
- * Pelayanan situs sumber TIDAK diikutsertakan.
+- Catatan: teks spam (judi online) yang disisipkan pihak tidak bertanggung
+- jawab pada halaman Beranda, Profil, Prosedur Pelayanan, dan Standar
+- Pelayanan situs sumber TIDAK diikutsertakan.
  */
 
 export type DocKind = "folder" | "file" | "form" | "sheet" | "doc" | "web" | "pdf" | "video";
@@ -210,7 +210,7 @@ export const pages: Record<string, PageData> = {
       },
     ],
   },
-"informasi-publik/daftar-informasi-publik": {
+  "informasi-publik/daftar-informasi-publik": {
     title: "Daftar Informasi Publik",
     source: `${S}/daftar-informasi-publik-4/`,
     blocks: [
@@ -226,15 +226,14 @@ export const pages: Record<string, PageData> = {
     source: `${S}/tata-cara-memperoleh-informasi-publik/`,
     blocks: prosedurPermintaan,
   },
-"informasi-publik/ringkasan-informasi-program-dan-kegiatan": {
+  "informasi-publik/ringkasan-informasi-program-dan-kegiatan": {
     title: "Ringkasan Informasi Program dan/Kegiatan",
     source: `${S}/ringkasan-informasi-program-dan-kegiatan/`,
     blocks: [
       { type: "embed", src: "https://drive.google.com/file/d/136Sz2izLZYofQQEec0SEQL0YaY5d1c_-/preview", title: "Ringkasan Informasi Program dan/Kegiatan", href: "https://drive.google.com/file/d/136Sz2izLZYofQQEec0SEQL0YaY5d1c_-/view?usp=sharing" },
     ],
   },
-  
-"informasi-publik/peraturan-keputusan-dan-kebijakan": {
+  "informasi-publik/peraturan-keputusan-dan-kebijakan": {
     title: "Peraturan, Keputusan, dan/atau Kebijakan bagi Publik",
     source: `${S}/peraturan-keputusan-dan-atau-kebijakan-bagi-publik/`,
     blocks: [
@@ -295,7 +294,7 @@ export const pages: Record<string, PageData> = {
       { type: "docs", items: [{ title: "Laporan Keuangan — Realisasi Anggaran Belanja", href: "https://bbppmpvbmti.kemendikdasmen.go.id/informasi-publik/realisasi-anggaran-belanja", kind: "web", category: "Laman BBPPMPV BMTI" }] },
     ],
   },
-"informasi-publik/survei-kepuasan-masyarakat": {
+  "informasi-publik/survei-kepuasan-masyarakat": {
     title: "Survei Kepuasan Masyarakat",
     source: `${S}/survei-kepuasan-masyarakat/`,
     blocks: [
@@ -424,8 +423,7 @@ export const pages: Record<string, PageData> = {
         ],
       },
     ],
-  }, 
- 
+  },
   "informasi-publik/organisasi-administrasi-kepegawaian-dan-keuangan": {
     title: "Organisasi, Administrasi, Kepegawaian, dan Keuangan",
     source: `${S}/organisasi-administrasi-kepegawaian-dan-keuangan-2/`,
@@ -465,7 +463,6 @@ export const pages: Record<string, PageData> = {
       { type: "embed", src: "https://drive.google.com/file/d/1o9HT4k7KbcElD0IgbvcIEWH9DRtTmmu6/preview", title: "Ringkasan Laporan Akses Informasi Publik (2)", href: "https://drive.google.com/file/d/1o9HT4k7KbcElD0IgbvcIEWH9DRtTmmu6/view" },
     ],
   },
- 
   "informasi-publik/informasi-aset": {
     title: "Informasi Aset",
     source: `${S}/informasi-aset-2/`,
@@ -583,7 +580,7 @@ export const pages: Record<string, PageData> = {
           {
             src: "layanan/standar-pelayanan.jpeg",
             alt: "Banner Standar Pelayanan Publik PPID BBPPMPV BMTI",
-            href: "https://drive.google.com/file/d/1oO6Vi7vIQNlT8YSBN4gAc1xQCH5GqYOd/view?usp=sharing"
+            href: "https://drive.google.com/file/d/1oO6Vi7vIQNlT8YSBN4gAc1xQCH5GqYOd/view?usp=sharing",
           },
         ],
       },
@@ -653,26 +650,11 @@ export const pages: Record<string, PageData> = {
       "Standar Layanan Magang (PKL) ini disusun sebagai pedoman dalam memberikan layanan publik yang berkualitas, transparan, dan akuntabel di lingkungan BBPPMPV BMTI.",
     blocks: [
       {
-        type: "heading",
-        eyebrow: "Standar Pelayanan Publik",
-        text: "Layanan Magang (PKL) BBPPMPV BMTI",
+        type: "embed",
+        src: "https://bbppmpvbmti.kemendikdasmen.go.id/assets-landing/img/galeri/Pelatihan-Praktek-Kerja-Lapangan.jpg",
+        title: "Standar Layanan Magang (PKL)",
+        href: "https://bbppmpvbmti.kemendikdasmen.go.id/assets-landing/img/galeri/Pelatihan-Praktek-Kerja-Lapangan.jpg",
       },
-      {
-        type: "text",
-        html: "Standar Layanan Magang (PKL) ini disusun sebagai pedoman dalam memberikan layanan publik yang berkualitas, transparan, dan akuntabel di lingkungan BBPPMPV BMTI.",
-      },
-      {
-        type: "docs",
-        items: [
-          {
-            title: "Poster Layanan Magang (PKL)",
-            href: "https://bbppmpvbmti.kemendikdasmen.go.id/assets-landing/img/galeri/Pelatihan-Praktek-Kerja-Lapangan.jpg",
-            kind: "web",
-            category: "Poster Resmi",
-          },
-        ],
-      },
-      { type: "contact" },
     ],
   },
   "layanan-informasi/layanan-ppid": { title: "Layanan PPID BBPPMPV BMTI", source: `${S}/layanan-ppid-bbppmpv-bmti/`, blocks: [{ type: "children" }] },

@@ -90,124 +90,141 @@ const mainServiceCards = [
 
 const magangCard = {
   eyebrow: "Standar Pelayanan Publik",
-  title: "Layanan Magang (PKL)",
+  title: "Layanan Magang & Pelatihan",
   description:
-    "Standar Layanan Magang (PKL) ini disusun sebagai pedoman dalam memberikan layanan publik yang berkualitas, transparan, dan akuntabel di lingkungan BBPPMPV BMTI.",
-  procedureHref: "/layanan-informasi/prosedur-layanan-magang",
-  posterHref:
-    "https://bbppmpvbmti.kemendikdasmen.go.id/assets-landing/img/galeri/Pelatihan-Praktek-Kerja-Lapangan.jpg",
+    "Pedoman standar layanan publik yang transparan dan akuntabel di lingkungan BBPPMPV BMTI mencakup magang (PKL), pelatihan, hingga pemanfaatan fasilitas.",
+  procedureHref: "/layanan-informasi/standar-pelayanan",
+  directLinks: [
+    {
+      label: "Layanan Magang (PKL)",
+      href: "/layanan-informasi/prosedur-layanan-magang",
+      featured: true,
+    },
+    {
+      label: "Pelatihan Hybrid",
+      href: "/layanan-informasi/standar-pelayanan#pelatihan-hybrid",
+    },
+    {
+      label: "Pelatihan Tatap Muka",
+      href: "/layanan-informasi/standar-pelayanan#pelatihan-tatap-muka",
+    },
+    {
+      label: "Pelatihan Daring",
+      href: "/layanan-informasi/standar-pelayanan#pelatihan-daring",
+    },
+    {
+      label: "Layanan Penggunaan Fasilitas Lembaga",
+      href: "/layanan-informasi/standar-pelayanan#penggunaan-fasilitas",
+    },
+    {
+      label: "Layanan Kunjungan (Study Tour)",
+      href: "/layanan-informasi/standar-pelayanan#layanan-kunjungan",
+    },
+    {
+      label: "Layanan Prioritas",
+      href: "/layanan-informasi/standar-pelayanan#layanan-prioritas",
+    },
+  ],
 };
 
 const integratedChannels = [
   {
     id: "wbs",
     name: "Whistle Blowing System",
-    desc: "Saluran pelaporan pelanggaran & integritas dengan identitas terlindungi",
+    domain: "wbs.kemendikdasmen.go.id",
+    desc: "Saluran pelaporan pelanggaran dan penyalahgunaan wewenang dengan jaminan kerahasiaan identitas pelapor.",
     href: "https://wbs.kemendikdasmen.go.id/",
     external: true,
-    bgClass: "from-[#132238] via-[#0F1B2E] to-[#0B1324]",
-    layoutType: "stacked",
-    card1Title: "Laporan Masuk",
-    card1Items: ["Kerahasiaan Pelapor", "Audit Investigasi"],
-    card2Title: "WBS Kemendikdasmen",
-    card2Badge: "Terlindungi",
-    card2Tag: "#integritas",
   },
   {
     id: "lapor",
     name: "SP4N-LAPOR!",
-    desc: "Layanan aspirasi dan pengaduan online rakyat terintegrasi nasional",
+    domain: "lapor.go.id",
+    desc: "Layanan aspirasi dan pengaduan online rakyat yang terintegrasi secara nasional.",
     href: "https://www.lapor.go.id/",
     external: true,
-    bgClass: "from-[#1A3452] via-[#13263E] to-[#0B1324]",
-    layoutType: "tilted",
-    leftTitle: "Kategori",
-    leftItems: ["Aspirasi Publik", "Pengaduan Layanan", "Permintaan Info"],
-    rightTitle: "Tagar",
-    rightTags: ["#lapor", "#sp4n", "#publik"],
   },
   {
     id: "eppid",
     name: "e-PPID Mobile",
-    desc: "Akses cepat permohonan informasi publik lewat aplikasi Android BMTI",
+    domain: "Aplikasi PPID BMTI (.APK)",
+    desc: "Akses cepat permohonan informasi publik dan pemantauan status layanan melalui perangkat Android BMTI.",
     href: "https://drive.google.com/drive/folders/1c3b7nI9G-t9cI9s5-E9J-o9a-L8x-R9Q",
     external: true,
-    bgClass: "from-[#16324A] via-[#102336] to-[#0B1324]",
-    layoutType: "table",
-    badge: "Aplikasi (.APK)",
-    rows: [
-      { no: "1", title: "Permohonan Online", status: "Tersedia" },
-      { no: "2", title: "Cek Status Permohonan", status: "Real-time" },
-      { no: "3", title: "Unduh Dokumen Publik", status: "Instan" },
-    ],
-  },
-  {
-    id: "simpul",
-    name: "Jejak Surat (Simpul)",
-    desc: "Pelacakan status surat masuk dan disposisi persuratan terpadu BMTI",
-    href: "https://bbppmpvbmti.kemendikdasmen.go.id/simpul/",
-    external: true,
-    bgClass: "from-[#1E2D42] via-[#142033] to-[#0B1324]",
-    layoutType: "table",
-    badge: "Tracking Surat",
-    rows: [
-      { no: "1", title: "Registrasi Loket ULP", status: "Terverifikasi" },
-      { no: "2", title: "Disposisi Unit Kerja", status: "Diproses" },
-      { no: "3", title: "Tanggapan Resmi", status: "Selesai" },
-    ],
   },
   {
     id: "ult",
     name: "ULT Kemendikdasmen",
-    desc: "Unit Layanan Terpadu konsultasi dan informasi resmi Kementerian",
+    domain: "ult.kemendikdasmen.go.id",
+    desc: "Pusat konsultasi, bantuan daring, dan layanan informasi resmi Kementerian Pendidikan Dasar dan Menengah.",
     href: "https://ult.kemendikdasmen.go.id/",
     external: true,
-    bgClass: "from-[#172B44] via-[#112035] to-[#0B1324]",
-    layoutType: "stacked",
-    card1Title: "Konsultasi Publik",
-    card1Items: ["Layanan Tatap Muka", "Pusat Bantuan Daring"],
-    card2Title: "ULT Pusat",
-    card2Badge: "Terintegrasi",
-    card2Tag: "#kemendikdasmen",
   },
   {
-    id: "standar",
-    name: "Standar & Maklumat",
-    desc: "Pedoman standar pelayanan publik dan komitmen maklumat PPID",
-    href: "/layanan-informasi/standar-pelayanan",
-    external: false,
-    bgClass: "from-[#1B3B58] via-[#13283E] to-[#0B1324]",
-    layoutType: "tilted",
-    leftTitle: "Dokumen",
-    leftItems: ["Maklumat PPID", "SOP Layanan", "Jadwal & Biaya Rp0"],
-    rightTitle: "Komitmen",
-    rightTags: ["#transparan", "#akuntabel"],
+    id: "ppid-kemendikdasmen",
+    name: "PPID Kemendikdasmen",
+    domain: "ppid.kemendikdasmen.go.id",
+    desc: "Portal layanan informasi publik terpadu Kementerian Pendidikan Dasar dan Menengah.",
+    href: "https://ppid.kemendikdasmen.go.id/",
+    external: true,
   },
-];
-
-const marqueeChannels = [
-  ...integratedChannels.map((ch, idx) => ({ ...ch, key: `primary-${idx}`, isClone: false })),
-  ...integratedChannels.map((ch, idx) => ({ ...ch, key: `clone-${idx}`, isClone: true })),
+  {
+    id: "ppid-vokasi",
+    name: "PPID Vokasi",
+    domain: "ppidvokasi.kemdikbud.go.id",
+    desc: "Layanan akses informasi dan dokumentasi publik di lingkungan Pendidikan Vokasi.",
+    href: "https://ppidvokasi.kemdikbud.go.id/",
+    external: true,
+  },
+  {
+    id: "lpse",
+    name: "Layanan Pengadaan Secara Elektronik (LPSE)",
+    domain: "spse.inaproc.id/kemendikdasmen",
+    desc: "Sistem layanan pengadaan barang dan jasa pemerintah secara elektronik yang transparan dan akuntabel.",
+    href: "https://spse.inaproc.id/kemendikdasmen/",
+    external: true,
+  },
+  {
+    id: "ukpbj",
+    name: "UKPBJ Kemendikdasmen",
+    domain: "ukpbj.kemendikdasmen.go.id",
+    desc: "Pusat pembinaan, pengelolaan, dan layanan pengadaan barang/jasa di lingkungan Kemendikdasmen.",
+    href: "https://ukpbj.kemendikdasmen.go.id/",
+    external: true,
+  },
+  {
+    id: "rumah-pendidikan",
+    name: "Rumah Pendidikan",
+    domain: "rumah.pendidikan.go.id",
+    desc: "Platform layanan digital terintegrasi untuk mendukung ekosistem pendidikan nasional.",
+    href: "https://rumah.pendidikan.go.id/",
+    external: true,
+  },
+  {
+    id: "casn",
+    name: "CASN Kemendikdasmen",
+    domain: "casn.kemendikdasmen.go.id",
+    desc: "Kanal resmi informasi rekrutmen dan seleksi Calon Aparatur Sipil Negara Kemendikdasmen.",
+    href: "https://casn.kemendikdasmen.go.id/",
+    external: true,
+  },
 ];
 ---
 
-<section id="layanan-informasi" class="bg-white relative overflow-hidden">
-  <!-- BAGIAN ATAS: Latar Belakang Dark Navy (#0B1324) -->
-  <div class="pt-20 sm:pt-24 pb-20 sm:pb-28 bg-[#0B1324] relative overflow-hidden">
+<section id="layanan-informasi" class="bg-white relative">
+  <!-- BAGIAN ATAS: Layanan Informasi Publik -->
+  <div class="pt-16 sm:pt-20 pb-16 sm:pb-20 bg-[#0E1729] relative overflow-hidden">
     <div
-      class="pointer-events-none absolute -top-40 right-0 w-[520px] h-[520px] rounded-full bg-[#5585A6]/15 blur-[130px]"
-      aria-hidden="true"
-    ></div>
-    <div
-      class="pointer-events-none absolute -bottom-40 left-0 w-[480px] h-[480px] rounded-full bg-[#38BDF8]/10 blur-[130px]"
+      class="pointer-events-none absolute -top-48 right-0 w-[520px] h-[520px] rounded-full bg-[#3B6E90]/15 blur-[160px]"
       aria-hidden="true"
     ></div>
 
-    <div class="container-corporate relative z-10 space-y-10">
-      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-2">
+    <div class="container-corporate relative z-10 space-y-8">
+      <!-- Header Section -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 pb-5 border-b border-slate-700/50">
         <div class="max-w-2xl">
-          <span class="section-eyebrow !text-[#60A5FA]">Layanan Satu Pintu</span>
-          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight">
+          <span class="section-eyebrow !text-[#88B8D8]">Layanan Satu Pintu</span>
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-50 tracking-tight">
             Layanan Informasi Publik
           </h2>
         </div>
@@ -215,7 +232,7 @@ const marqueeChannels = [
         <div class="flex flex-wrap items-center gap-2.5 shrink-0">
           <a
             href="/layanan-informasi"
-            class="btn-primary inline-flex items-center gap-2 rounded-lg !bg-[#5585A6] hover:!bg-[#6394B5] !border !border-[#7BA7C4]/40 !text-white !py-2.5 !px-5 !text-xs sm:!text-sm font-semibold shadow-sm transition-colors"
+            class="btn-primary inline-flex items-center gap-2 rounded-lg !bg-[#3B6E90] hover:!bg-[#497FA3] !border !border-[#679BBF]/30 !text-white !py-2 !px-4 !text-xs sm:!text-sm font-semibold shadow-sm transition-colors"
           >
             <span>Pusat Layanan</span>
             <svg class="w-4 h-4 text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -225,9 +242,9 @@ const marqueeChannels = [
           </a>
           <a
             href="/layanan-informasi/standar-pelayanan"
-            class="inline-flex items-center gap-2 rounded-lg py-2.5 px-5 text-xs sm:text-sm font-semibold bg-white/[0.04] hover:bg-white/[0.09] text-white border border-white/15 backdrop-blur-md shadow-sm transition-all"
+            class="inline-flex items-center gap-2 rounded-lg py-2 px-4 text-xs sm:text-sm font-semibold bg-[#15223B] hover:bg-[#1B2B4A] text-slate-200 hover:text-white border border-slate-700/70 transition-colors"
           >
-            <svg class="w-4 h-4 text-[#60A5FA]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg class="w-4 h-4 text-[#88B8D8]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path>
               <circle cx="12" cy="8" r="6"></circle>
             </svg>
@@ -236,30 +253,30 @@ const marqueeChannels = [
         </div>
       </div>
 
-      <!-- Grid Utama: Kartu Layanan & Kartu Magang Dominan (col-span-full) -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- Grid Utama -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
         {
           mainServiceCards.map((service) => (
-            <div class="group rounded-2xl p-6 sm:p-7 bg-[#111C33]/75 hover:bg-[#15223E]/90 backdrop-blur-md border border-white/10 hover:border-[#5585A6]/60 shadow-[0_12px_32px_-12px_rgba(2,6,23,0.7)] transition-all duration-300 flex flex-col justify-between">
+            <div class="group rounded-2xl p-5 sm:p-6 bg-[#142038] hover:bg-[#182642] border border-slate-700/50 hover:border-[#679BBF]/45 transition-all duration-200 flex flex-col justify-between">
               <div>
-                <div class="flex items-center justify-between gap-4 mb-5">
-                  <div class="text-[#60A5FA] group-hover:scale-105 transition-transform duration-300">
+                <div class="flex items-center gap-2.5 mb-2.5">
+                  <div class="text-[#88B8D8] shrink-0">
                     {service.icon === "file-check" && (
-                      <svg class="w-7 h-7 stroke-[1.8]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                      <svg class="w-5 h-5 stroke-[1.9]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4"></path>
                         <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
                         <path d="m3 15 2 2 4-4"></path>
                       </svg>
                     )}
                     {service.icon === "shield-alert" && (
-                      <svg class="w-7 h-7 stroke-[1.8]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                      <svg class="w-5 h-5 stroke-[1.9]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
                         <path d="M12 8v4"></path>
                         <path d="M12 16h.01"></path>
                       </svg>
                     )}
                     {service.icon === "scale" && (
-                      <svg class="w-7 h-7 stroke-[1.8]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                      <svg class="w-5 h-5 stroke-[1.9]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
                         <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path>
                         <path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path>
                         <path d="M7 21h10"></path>
@@ -268,45 +285,46 @@ const marqueeChannels = [
                       </svg>
                     )}
                     {service.icon === "megaphone" && (
-                      <svg class="w-7 h-7 stroke-[1.8]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                      <svg class="w-5 h-5 stroke-[1.9]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
                         <path d="m3 11 18-5v12L3 14v-3z"></path>
                         <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"></path>
                       </svg>
                     )}
                   </div>
+
+                  <h3 class="text-base sm:text-lg font-bold text-slate-50 leading-snug tracking-tight">
+                    {service.title}
+                  </h3>
                 </div>
 
-                <h3 class="text-lg sm:text-xl font-bold text-white leading-snug tracking-tight mb-2">
-                  {service.title}
-                </h3>
-
-                <p class="text-xs sm:text-[13px] text-slate-300/80 leading-relaxed mb-6">
+                <p class="text-xs sm:text-[13px] text-slate-300/85 leading-relaxed mb-4">
                   {service.description}
                 </p>
 
-                <div class="space-y-2 relative z-20">
+                <div class="divide-y divide-slate-700/55 border-y border-slate-700/55">
                   {service.directLinks.map((dl) => (
                     <a
                       href={dl.href}
                       target={dl.external ? "_blank" : undefined}
                       rel={dl.external ? "noopener noreferrer" : undefined}
-                      class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-xl bg-white/[0.03] hover:bg-white/[0.08] border border-white/10 hover:border-[#60A5FA]/40 text-xs font-medium text-slate-200 hover:text-white transition-all group/link cursor-pointer"
+                      class="flex items-center justify-between gap-3 py-2.5 text-xs sm:text-[13px] font-medium text-slate-200 hover:text-white transition-colors group/link cursor-pointer"
                     >
-                      <span class="truncate">{dl.label}</span>
-                      <svg class="w-3.5 h-3.5 text-slate-400 group-hover/link:text-[#60A5FA] shrink-0 transition-colors" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M15 3h6v6"></path>
-                        <path d="M10 14 21 3"></path>
-                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <span class="truncate group-hover/link:translate-x-1 transition-transform duration-200">
+                        {dl.label}
+                      </span>
+                      <svg class="w-3.5 h-3.5 text-slate-400 group-hover/link:text-[#88B8D8] shrink-0 transition-colors" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M7 17 17 7"></path>
+                        <path d="M7 7h10v10"></path>
                       </svg>
                     </a>
                   ))}
                 </div>
               </div>
 
-              <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-end relative z-20">
+              <div class="mt-4 flex items-center justify-end">
                 <a
                   href={service.procedureHref}
-                  class="inline-flex items-center gap-1.5 text-xs font-bold text-[#60A5FA] hover:text-white group/btn transition-colors cursor-pointer"
+                  class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#88B8D8] hover:text-[#B4D6EC] group/btn transition-colors cursor-pointer"
                 >
                   <span>Lihat Detail Layanan</span>
                   <svg class="w-3.5 h-3.5 transition-transform group-hover/btn:translate-x-1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -319,46 +337,72 @@ const marqueeChannels = [
           ))
         }
 
-        <!-- KARTU KHUSUS: Layanan Magang (PKL) (Tampil Dominan / Full Width di Grid Utama) -->
-        <div class="col-span-full relative rounded-3xl bg-gradient-to-br from-[#132238] via-[#0F1B2E] to-[#0B1324] backdrop-blur-md border border-white/15 hover:border-[#5585A6]/50 shadow-[0_20px_50px_-15px_rgba(2,6,23,0.85)] transition-all duration-300 overflow-hidden p-6 sm:p-8 lg:p-10">
-          <div class="absolute -right-20 -bottom-20 w-72 h-72 rounded-full bg-[#5585A6]/15 blur-3xl pointer-events-none" aria-hidden="true"></div>
+        <!-- KARTU KHUSUS: Layanan Magang & Pelatihan -->
+        <div class="col-span-full rounded-2xl p-5 sm:p-6 bg-[#142038] hover:bg-[#182642] border border-slate-700/50 hover:border-[#679BBF]/45 transition-all duration-200">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
+            <div class="lg:col-span-5 flex flex-col justify-between lg:border-r lg:border-slate-700/55 lg:pr-7">
+              <div>
+                <span class="inline-block text-[11px] font-bold uppercase tracking-widest text-[#88B8D8] mb-2">
+                  {magangCard.eyebrow}
+                </span>
 
-          <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
-            <div class="max-w-3xl">
-              <span class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#60A5FA] uppercase tracking-wider mb-2">
-                <span class="w-2 h-2 rounded-full bg-[#60A5FA]"></span>
-                {magangCard.eyebrow}
-              </span>
-              <h3 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight leading-snug mb-3">
-                {magangCard.title}
-              </h3>
-              <p class="text-xs sm:text-sm text-slate-300/90 leading-relaxed mb-6">
-                {magangCard.description}
-              </p>
+                <div class="flex items-center gap-2.5 mb-2.5">
+                  <div class="text-[#88B8D8] shrink-0">
+                    <svg class="w-5 h-5 stroke-[1.9]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                      <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                    </svg>
+                  </div>
 
-              <!-- Tombol Aksi -->
-              <div class="flex flex-wrap items-center gap-3 relative z-20">
+                  <h3 class="text-base sm:text-lg font-bold text-slate-50 leading-snug tracking-tight">
+                    {magangCard.title}
+                  </h3>
+                </div>
+
+                <p class="text-xs sm:text-[13px] text-slate-300/85 leading-relaxed">
+                  {magangCard.description}
+                </p>
+              </div>
+
+              <div class="mt-4 pt-3.5 border-t border-slate-700/55">
                 <a
                   href={magangCard.procedureHref}
-                  class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#5585A6] hover:bg-[#6394B5] border border-[#7BA7C4]/40 text-xs sm:text-sm font-bold text-white transition-all shadow-sm cursor-pointer"
+                  class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#88B8D8] hover:text-[#B4D6EC] group/btn transition-colors cursor-pointer"
                 >
-                  <span>Lihat Detail Layanan Magang</span>
-                  <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <span>Lihat Semua Standar Pelayanan</span>
+                  <svg class="w-3.5 h-3.5 transition-transform group-hover/btn:translate-x-1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M5 12h14"></path>
                     <path d="m12 5 7 7-7 7"></path>
                   </svg>
                 </a>
-
-
               </div>
             </div>
 
-            <!-- Badge / Icon Penghias Sisi Kanan -->
-            <div class="hidden lg:flex items-center justify-center p-6 bg-white/[0.03] border border-white/10 rounded-2xl shrink-0">
-              <svg class="w-20 h-20 text-[#5585A6]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
-                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
-              </svg>
+            <div class="lg:col-span-7 flex flex-col justify-center">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 border-t border-slate-700/55">
+                {magangCard.directLinks.map((dl) => (
+                  <a
+                    href={dl.href}
+                    class:list={[
+                      "flex items-center justify-between gap-3 py-2.5 border-b border-slate-700/55 text-xs sm:text-[13px] font-medium text-slate-200 hover:text-white transition-colors group/link cursor-pointer",
+                      dl.featured && "sm:col-span-2",
+                    ]}
+                  >
+                    <span class="flex items-center gap-2 leading-snug group-hover/link:translate-x-1 transition-transform duration-200">
+                      {dl.featured && (
+                        <span class="w-1.5 h-1.5 rounded-full bg-[#88B8D8] shrink-0" title="Layanan Utama"></span>
+                      )}
+                      <span class={dl.featured ? "font-semibold text-white" : ""}>
+                        {dl.label}
+                      </span>
+                    </span>
+                    <svg class="w-3.5 h-3.5 text-slate-400 group-hover/link:text-[#88B8D8] shrink-0 transition-colors" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 12h14"></path>
+                      <path d="m12 5 7 7-7 7"></path>
+                    </svg>
+                  </a>
+                ))}
+              </div>
             </div>
           </div>
         </div>
@@ -366,224 +410,181 @@ const marqueeChannels = [
     </div>
   </div>
 
-  <!-- BAGIAN BAWAH: Kanal Layanan Terintegrasi (Latar Putih Bersih Polos) -->
-  <div class="pt-16 sm:pt-20 pb-20 sm:pb-28 bg-white relative overflow-hidden">
-    <div class="container-corporate relative z-10 space-y-12">
-      <!-- Header Rata Tengah -->
-      <div class="max-w-2xl mx-auto text-center space-y-3">
-        <span class="inline-flex items-center gap-2 text-[11px] sm:text-xs font-bold uppercase tracking-[0.2em] text-[#5585A6]">
-          <span class="w-4 h-[2px] bg-[#5585A6] rounded-full"></span>
-          <span>SINERGI LAYANAN</span>
-          <span class="w-4 h-[2px] bg-[#5585A6] rounded-full"></span>
-        </span>
-        <h3 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0B1324] leading-[1.15] tracking-tight">
-          Kanal Layanan Terintegrasi
-        </h3>
-      </div>
+  <!-- BAGIAN BAWAH: Kanal Layanan Terintegrasi (Compact & Tanpa Badge Pill) -->
+  <div id="kanal-layanan-section" class="pt-16 sm:pt-20 pb-20 sm:pb-24 bg-[#F4F7FA] border-t border-slate-200/80 relative">
+    <div class="container-corporate">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+        <!-- KOLOM KIRI: Daftar Navigasi Kanal Tetap Diam Saat Di-scroll -->
+        <div id="kanal-left-wrapper" class="lg:col-span-5 relative">
+          <div id="kanal-left-pinned" class="lg:sticky lg:top-28 space-y-4">
+            <div class="space-y-1.5">
+              <div class="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-[#3B6E90]">
+                <span class="w-4 h-[2px] bg-[#3B6E90] rounded-full"></span>
+                <span>SINERGI LAYANAN</span>
+              </div>
+              <h3 class="text-xl sm:text-2xl lg:text-[26px] font-extrabold text-[#10203B] tracking-tight">
+                Kanal Layanan Terintegrasi
+              </h3>
+            </div>
 
-      <!-- Marquee Viewport + Track -->
-      <div class="marquee-wrapper relative -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8 overflow-hidden">
-        <div class="marquee-track flex gap-6 sm:gap-7 py-3 w-max">
+            <nav aria-label="Navigasi Kanal Layanan" class="flex flex-col space-y-0.5 border-l border-slate-200/90">
+              {
+                integratedChannels.map((ch, idx) => (
+                  <button
+                    type="button"
+                    data-channel-nav={idx}
+                    data-target={`channel-card-${ch.id}`}
+                    class:list={[
+                      "channel-nav-btn relative -ml-px pl-3.5 py-1 text-left text-sm sm:text-[15px] font-semibold tracking-tight leading-snug border-l-2 transition-all duration-200 cursor-pointer",
+                      idx === 0
+                        ? "border-[#3B6E90] text-[#10203B]"
+                        : "border-transparent text-slate-400 hover:text-slate-600 hover:border-slate-300",
+                    ]}
+                  >
+                    {ch.name}
+                  </button>
+                ))
+              }
+            </nav>
+          </div>
+        </div>
+
+        <!-- KOLOM KANAN: Tumpukan Card Compact -->
+        <div class="lg:col-span-7 space-y-3.5">
           {
-            marqueeChannels.map((ch) => (
+            integratedChannels.map((ch, idx) => (
               <a
+                id={`channel-card-${ch.id}`}
+                data-channel-card={idx}
                 href={ch.href}
                 target={ch.external ? "_blank" : undefined}
                 rel={ch.external ? "noopener noreferrer" : undefined}
-                aria-label={ch.isClone ? undefined : `${ch.name} - ${ch.desc}`}
-                aria-hidden={ch.isClone ? "true" : undefined}
-                tabindex={ch.isClone ? -1 : undefined}
-                class="channel-card group relative rounded-[24px] w-[280px] sm:w-[320px] md:w-[340px] h-[370px] sm:h-[385px] shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#5585A6] cursor-pointer"
+                class="group scroll-mt-28 block rounded-xl p-4 sm:p-5 bg-white border border-slate-200/85 hover:border-[#7CA7C4] shadow-[0_1px_6px_-2px_rgba(16,32,59,0.04)] hover:shadow-[0_10px_24px_-10px_rgba(16,32,59,0.1)] transition-all duration-200 cursor-pointer"
               >
-                <!-- Shell Latar Card -->
-                <div
-                  class={`channel-card-shell absolute inset-0 rounded-[24px] bg-gradient-to-b ${ch.bgClass} border border-slate-200/20 shadow-[0_14px_32px_-12px_rgba(11,19,36,0.2)] transition-all duration-300`}
-                ></div>
+                <!-- Baris Atas: Logo + Judul + Domain di Kiri, Ikon Panah di Kanan -->
+                <div class="flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-3 min-w-0">
+                    <!-- Wadah Logo Compact -->
+                    <div
+                      class:list={[
+                        "h-10 rounded-lg bg-[#F4F7FA] border border-slate-200/80 group-hover:bg-[#EEF4F8] group-hover:border-[#B8D1E2] flex items-center justify-center shrink-0 transition-colors",
+                        ch.id === "lapor" ? "px-2.5" : "w-10",
+                      ]}
+                    >
+                      {ch.id === "wbs" && (
+                        <svg class="w-5 h-5" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M40 10L64 20V39C64 54.5 53.8 68.5 40 73C26.2 68.5 16 54.5 16 39V20L40 10Z" stroke="#10203B" stroke-width="5" stroke-linejoin="round" />
+                          <path d="M40 26V44" stroke="#3B6E90" stroke-width="5.5" stroke-linecap="round" />
+                          <circle cx="40" cy="54" r="3.5" fill="#3B6E90" />
+                        </svg>
+                      )}
 
-                <!-- Konten Card -->
-                <div class="channel-card-content relative z-10 h-full pt-8 px-6 pb-0 flex flex-col justify-between overflow-hidden rounded-[24px] transition-opacity duration-250">
-                  <div class="relative z-10 text-center px-2">
-                    <h4 class="text-xl sm:text-2xl font-bold text-white tracking-tight leading-snug">
-                      {ch.name}
-                    </h4>
-                    <p class="text-xs sm:text-[13px] text-slate-300/90 mt-2 max-w-[250px] mx-auto leading-relaxed">
-                      {ch.desc}
-                    </p>
+                      {ch.id === "lapor" && (
+                        <svg class="h-5 w-auto" viewBox="0 0 230 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M 10 10 H 54 V 38 H 23 L 13 47 V 38 H 10 Z" stroke="#10203B" stroke-width="6" stroke-linejoin="round" />
+                          <path d="M 30 23 H 76 V 51 H 69 V 60 L 58 51 H 30 Z" stroke="#3B6E90" stroke-width="6.5" stroke-linejoin="round" />
+                          <text x="86" y="51" fill="#10203B" font-family="Arial, sans-serif" font-weight="900" font-size="31">LAPOR!</text>
+                        </svg>
+                      )}
+
+                      {ch.id === "eppid" && (
+                        <svg class="w-5 h-5" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <rect x="22" y="10" width="36" height="60" rx="8" stroke="#10203B" stroke-width="5" />
+                          <circle cx="40" cy="40" r="8" stroke="#3B6E90" stroke-width="4.5" />
+                          <path d="M46 46L52 52" stroke="#3B6E90" stroke-width="4.5" stroke-linecap="round" />
+                          <circle cx="40" cy="61" r="2.6" fill="#10203B" />
+                        </svg>
+                      )}
+
+                      {ch.id === "ult" && (
+                        <svg class="w-5 h-5" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <circle cx="40" cy="40" r="26" stroke="#10203B" stroke-width="5" />
+                          <path d="M24 46C24 37.1634 31.1634 30 40 30C48.8366 30 56 37.1634 56 46" stroke="#3B6E90" stroke-width="5" stroke-linecap="round" />
+                          <rect x="20" y="42" width="7" height="12" rx="3.5" fill="#10203B" />
+                          <rect x="53" y="42" width="7" height="12" rx="3.5" fill="#3B6E90" />
+                        </svg>
+                      )}
+
+                      {ch.id === "ppid-kemendikdasmen" && (
+                        <svg class="w-5 h-5" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <circle cx="40" cy="40" r="26" stroke="#10203B" stroke-width="5" />
+                          <ellipse cx="40" cy="40" rx="12" ry="26" stroke="#3B6E90" stroke-width="4.5" />
+                          <path d="M15 40H65" stroke="#3B6E90" stroke-width="4.5" stroke-linecap="round" />
+                        </svg>
+                      )}
+
+                      {ch.id === "ppid-vokasi" && (
+                        <svg class="w-5 h-5" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <circle cx="40" cy="40" r="14" stroke="#10203B" stroke-width="5" />
+                          <circle cx="40" cy="40" r="5" fill="#3B6E90" />
+                          <path d="M40 16V22M40 58V64M16 40H22M58 40H64M23 23L27.5 27.5M52.5 52.5L57 57M57 23L52.5 27.5M27.5 52.5L23 57" stroke="#3B6E90" stroke-width="5" stroke-linecap="round" />
+                        </svg>
+                      )}
+
+                      {ch.id === "lpse" && (
+                        <svg class="w-5 h-5" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <rect x="18" y="20" width="44" height="30" rx="4" stroke="#10203B" stroke-width="5" />
+                          <path d="M12 56H68" stroke="#10203B" stroke-width="5" stroke-linecap="round" />
+                          <path d="M33 35L38 40L48 30" stroke="#3B6E90" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                      )}
+
+                      {ch.id === "ukpbj" && (
+                        <svg class="w-5 h-5" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <rect x="16" y="26" width="48" height="36" rx="6" stroke="#10203B" stroke-width="5" />
+                          <path d="M30 26V20C30 17.7909 31.7909 16 34 16H46C48.2091 16 50 17.7909 50 20V26" stroke="#3B6E90" stroke-width="5" />
+                          <path d="M33 44L38 49L48 39" stroke="#3B6E90" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                      )}
+
+                      {ch.id === "rumah-pendidikan" && (
+                        <svg class="w-5 h-5" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M14 38L40 16L66 38" stroke="#10203B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+                          <path d="M22 34V62H58V34" stroke="#10203B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+                          <rect x="34" y="44" width="12" height="18" rx="2" stroke="#3B6E90" stroke-width="4.5" />
+                        </svg>
+                      )}
+
+                      {ch.id === "casn" && (
+                        <svg class="w-5 h-5" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <rect x="18" y="14" width="44" height="52" rx="6" stroke="#10203B" stroke-width="5" />
+                          <circle cx="40" cy="33" r="7" stroke="#3B6E90" stroke-width="4.5" />
+                          <path d="M28 53C28 47.4772 33.3726 43 40 43C46.6274 43 52 47.4772 52 53" stroke="#3B6E90" stroke-width="4.5" stroke-linecap="round" />
+                        </svg>
+                      )}
+                    </div>
+
+                    <div class="min-w-0">
+                      <h4 class="text-sm sm:text-base font-bold text-[#10203B] group-hover:text-[#3B6E90] tracking-tight leading-snug truncate transition-colors">
+                        {ch.name}
+                      </h4>
+                      <span class="block text-[11px] font-mono text-slate-400 truncate">
+                        {ch.domain}
+                      </span>
+                    </div>
                   </div>
 
-                  <div class="relative z-10 w-full h-[210px] mt-4 select-none">
-                    {ch.layoutType === "stacked" && (
-                      <div class="relative w-full h-full">
-                        <div class="absolute left-0 top-2 w-[78%] h-full bg-white/95 rounded-t-2xl p-4 shadow-md border border-slate-100">
-                          <div class="flex items-center justify-between mb-3">
-                            <div class="flex items-center gap-2">
-                              <span class="w-4 h-4 rounded bg-[#5585A6] inline-block"></span>
-                              <span class="text-xs font-bold text-[#0B1324]">{ch.card1Title}</span>
-                            </div>
-                            <span class="text-[10px] text-slate-400">⌄</span>
-                          </div>
-                          <p class="text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-1.5">Fitur Utama</p>
-                          <div class="space-y-1.5">
-                            {ch.card1Items?.map((item) => (
-                              <div class="flex items-center gap-1.5 text-[11px] text-slate-600">
-                                <span class="w-2 h-2 rounded-full bg-[#5585A6]/50"></span>
-                                <span class="truncate">{item}</span>
-                              </div>
-                            ))}
-                          </div>
-                        </div>
-
-                        <div class="absolute right-0 top-14 w-[76%] h-full bg-white rounded-t-2xl p-4 shadow-[0_-8px_24px_rgba(11,19,36,0.14)] border border-slate-100">
-                          <div class="flex items-center justify-between mb-2.5">
-                            <div class="flex items-center gap-2">
-                              <span class="w-4 h-4 rounded bg-[#0B1324] inline-block"></span>
-                              <span class="text-xs font-bold text-[#0B1324]">{ch.card2Title}</span>
-                            </div>
-                            <span class="text-[10px] text-slate-400">⌄</span>
-                          </div>
-                          <p class="text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-1">Status Kanal</p>
-                          <div class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-[#F1F5F9] text-[#5585A6] text-[11px] font-bold mb-2">
-                            <span class="w-1.5 h-1.5 rounded-full bg-[#5585A6]"></span>
-                            <span>{ch.card2Badge}</span>
-                          </div>
-                          <p class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Tag: <span class="text-slate-600 font-medium">{ch.card2Tag}</span></p>
-                        </div>
-                      </div>
-                    )}
-
-                    {ch.layoutType === "tilted" && (
-                      <div class="relative w-full h-full flex items-center justify-center pt-3">
-                        <div class="w-[58%] bg-white rounded-2xl p-4 shadow-lg border border-slate-100 -rotate-6 -translate-x-5 translate-y-2">
-                          <p class="text-xs font-bold text-[#0B1324] mb-2.5">{ch.leftTitle}</p>
-                          <div class="space-y-2">
-                            {ch.leftItems?.map((item) => (
-                              <div class="flex items-center gap-2 text-[11px] text-slate-600">
-                                <span class="text-[#5585A6] font-bold">›</span>
-                                <span class="w-2.5 h-2 rounded-xs bg-[#5585A6]/70 inline-block shrink-0"></span>
-                                <span class="truncate">{item}</span>
-                              </div>
-                            ))}
-                          </div>
-                        </div>
-
-                        <div class="w-[54%] bg-white rounded-2xl p-4 shadow-xl border border-slate-100 rotate-6 translate-x-4 -translate-y-3">
-                          {ch.id === "lapor" ? (
-                            <div class="mb-2">
-                              <svg viewBox="0 0 230 70" class="w-28 h-auto" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M 10 10 H 54 V 38 H 23 L 13 47 V 38 H 10 Z" fill="none" stroke="#94A3B8" stroke-width="5" />
-                                <path d="M 30 23 H 76 V 51 H 69 V 60 L 58 51 H 30 Z" fill="none" stroke="#5585A6" stroke-width="5.5" />
-                                <text x="86" y="51" fill="#0B1324" font-family="Arial, sans-serif" font-weight="900" font-size="31">LAPOR!</text>
-                              </svg>
-                            </div>
-                          ) : (
-                            <p class="text-xs font-bold text-[#0B1324] mb-2">{ch.rightTitle}</p>
-                          )}
-                          <div class="space-y-1.5">
-                            {ch.rightTags?.map((tag) => (
-                              <div class="text-[11px] font-semibold text-[#5585A6]">
-                                {tag}
-                              </div>
-                            ))}
-                          </div>
-                        </div>
-                      </div>
-                    )}
-
-                    {ch.layoutType === "table" && (
-                      <div class="w-full h-full pt-3">
-                        <div class="w-full h-full bg-white rounded-t-2xl p-4 shadow-lg border border-slate-100">
-                          <div class="grid grid-cols-12 text-[10px] font-semibold text-slate-400 pb-2 border-b border-slate-100">
-                            <span class="col-span-2">#</span>
-                            <span class="col-span-6">Aa Layanan</span>
-                            <span class="col-span-4 text-right">Status</span>
-                          </div>
-
-                          <div class="py-2 flex items-center gap-1.5 border-b border-slate-100">
-                            <span class="text-[10px] text-slate-400">⌄</span>
-                            <span class="px-2 py-0.5 rounded bg-[#F1F5F9] text-[#5585A6] text-[10px] font-bold">
-                              {ch.badge}
-                            </span>
-                            <span class="text-xs text-slate-400">···</span>
-                          </div>
-
-                          <div class="divide-y divide-slate-100">
-                            {ch.rows?.map((row) => (
-                              <div class="grid grid-cols-12 items-center py-2 text-[11px]">
-                                <span class="col-span-2 text-slate-400">{row.no}</span>
-                                <span class="col-span-6 font-semibold text-[#0B1324] truncate">{row.title}</span>
-                                <span class="col-span-4 text-right text-[#5585A6] font-medium truncate">{row.status}</span>
-                              </div>
-                            ))}
-                          </div>
-                        </div>
-                      </div>
-                    )}
-                  </div>
-                </div>
-
-                <!-- Logo & Tombol Panah Lingkaran saat Hover -->
-                <div class="channel-card-logo pointer-events-none absolute inset-0 z-20 flex flex-col items-center justify-center gap-4 opacity-0 scale-95 transition-all duration-300">
-                  {ch.id === "wbs" && (
-                    <svg class="w-20 h-20" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M40 10L64 20V39C64 54.5 53.8 68.5 40 73C26.2 68.5 16 54.5 16 39V20L40 10Z" stroke="#0B1324" stroke-width="4" stroke-linejoin="round" />
-                      <path d="M40 26V44" stroke="#5585A6" stroke-width="4.5" stroke-linecap="round" />
-                      <circle cx="40" cy="54" r="3" fill="#5585A6" />
-                    </svg>
-                  )}
-
-                  {ch.id === "lapor" && (
-                    <svg class="w-40 h-auto" viewBox="0 0 230 70" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M 10 10 H 54 V 38 H 23 L 13 47 V 38 H 10 Z" stroke="#0B1324" stroke-width="5" stroke-linejoin="round" />
-                      <path d="M 30 23 H 76 V 51 H 69 V 60 L 58 51 H 30 Z" stroke="#5585A6" stroke-width="5.5" stroke-linejoin="round" />
-                      <text x="86" y="51" fill="#0B1324" font-family="Arial, sans-serif" font-weight="900" font-size="31">LAPOR!</text>
-                    </svg>
-                  )}
-
-                  {ch.id === "eppid" && (
-                    <svg class="w-20 h-20" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <rect x="22" y="10" width="36" height="60" rx="8" stroke="#0B1324" stroke-width="4" />
-                      <circle cx="40" cy="40" r="8" stroke="#5585A6" stroke-width="3.5" />
-                      <path d="M46 46L52 52" stroke="#5585A6" stroke-width="3.5" stroke-linecap="round" />
-                      <circle cx="40" cy="61" r="2.2" fill="#0B1324" />
-                    </svg>
-                  )}
-
-                  {ch.id === "simpul" && (
-                    <svg class="w-20 h-20" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <circle cx="22" cy="24" r="7" stroke="#0B1324" stroke-width="3.8" />
-                      <circle cx="58" cy="24" r="7" stroke="#5585A6" stroke-width="3.8" />
-                      <circle cx="40" cy="56" r="7" stroke="#0B1324" stroke-width="3.8" />
-                      <path d="M28 28L35 50M52 28L45 50M29 24H51" stroke="#5585A6" stroke-width="3.5" stroke-linecap="round" />
-                    </svg>
-                  )}
-
-                  {ch.id === "ult" && (
-                    <svg class="w-20 h-20" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <circle cx="40" cy="40" r="26" stroke="#0B1324" stroke-width="4" />
-                      <path d="M24 46C24 37.1634 31.1634 30 40 30C48.8366 30 56 37.1634 56 46" stroke="#5585A6" stroke-width="4" stroke-linecap="round" />
-                      <rect x="20" y="42" width="7" height="12" rx="3.5" fill="#0B1324" />
-                      <rect x="53" y="42" width="7" height="12" rx="3.5" fill="#5585A6" />
-                    </svg>
-                  )}
-
-                  {ch.id === "standar" && (
-                    <svg class="w-20 h-20" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <circle cx="40" cy="32" r="17" stroke="#0B1324" stroke-width="4" />
-                      <path d="M29 47L24 68L40 60L56 68L51 47" stroke="#5585A6" stroke-width="4" stroke-linejoin="round" />
-                    </svg>
-                  )}
-
-                  <span class="text-sm font-extrabold tracking-tight text-[#0B1324]">
-                    {ch.name}
-                  </span>
-
-                  <span class="channel-action-btn w-11 h-11 rounded-full border border-slate-300 bg-white text-[#5585A6] flex items-center justify-center shadow-xs transition-all duration-300">
-                    <svg class="w-4 h-4 stroke-[2] transition-transform duration-300" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M5 12h14"></path>
-                      <path d="m12 5 7 7-7 7"></path>
+                  <span class="w-7 h-7 rounded-lg bg-[#F4F7FA] border border-slate-200/80 group-hover:bg-[#3B6E90] group-hover:border-[#3B6E90] text-[#3B6E90] group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
+                    <svg
+                      class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M7 17 17 7"></path>
+                      <path d="M7 7h10v10"></path>
                     </svg>
                   </span>
                 </div>
+
+                <!-- Deskripsi Singkat -->
+                <p class="mt-2.5 text-xs sm:text-[13px] text-slate-600 leading-relaxed">
+                  {ch.desc}
+                </p>
               </a>
             ))
           }
@@ -593,60 +594,100 @@ const marqueeChannels = [
   </div>
 </section>
 
-<style>
-  @keyframes channel-marquee {
-    0% {
-      transform: translate3d(0, 0, 0);
-    }
-    100% {
-      transform: translate3d(-50%, 0, 0);
-    }
+<script>
+  function initKanalLayananSticky() {
+    const leftWrapper = document.getElementById("kanal-left-wrapper");
+    const leftPinned = document.getElementById("kanal-left-pinned");
+    const navButtons = document.querySelectorAll<HTMLButtonElement>("[data-channel-nav]");
+    const cards = document.querySelectorAll<HTMLElement>("[data-channel-card]");
+
+    if (!leftWrapper || !leftPinned || !navButtons.length || !cards.length) return;
+
+    const TOP_OFFSET = 112;
+
+    const updatePinnedPosition = () => {
+      if (window.innerWidth < 1024) {
+        leftPinned.style.position = "";
+        leftPinned.style.top = "";
+        leftPinned.style.bottom = "";
+        leftPinned.style.left = "";
+        leftPinned.style.width = "";
+        return;
+      }
+
+      const wrapperRect = leftWrapper.getBoundingClientRect();
+      const pinnedHeight = leftPinned.offsetHeight;
+
+      if (wrapperRect.top > TOP_OFFSET) {
+        leftPinned.style.position = "relative";
+        leftPinned.style.top = "auto";
+        leftPinned.style.bottom = "auto";
+        leftPinned.style.left = "auto";
+        leftPinned.style.width = "auto";
+      } else if (wrapperRect.bottom - pinnedHeight > TOP_OFFSET) {
+        leftPinned.style.position = "fixed";
+        leftPinned.style.top = `${TOP_OFFSET}px`;
+        leftPinned.style.bottom = "auto";
+        leftPinned.style.left = `${wrapperRect.left}px`;
+        leftPinned.style.width = `${wrapperRect.width}px`;
+      } else {
+        leftPinned.style.position = "absolute";
+        leftPinned.style.top = "auto";
+        leftPinned.style.bottom = "0px";
+        leftPinned.style.left = "0px";
+        leftPinned.style.width = "100%";
+      }
+    };
+
+    const setActiveNav = (activeIndex: number) => {
+      navButtons.forEach((btn, idx) => {
+        if (idx === activeIndex) {
+          btn.classList.remove("border-transparent", "text-slate-400", "hover:text-slate-600", "hover:border-slate-300");
+          btn.classList.add("border-[#3B6E90]", "text-[#10203B]");
+        } else {
+          btn.classList.remove("border-[#3B6E90]", "text-[#10203B]");
+          btn.classList.add("border-transparent", "text-slate-400", "hover:text-slate-600", "hover:border-slate-300");
+        }
+      });
+    };
+
+    const updateActiveCardOnScroll = () => {
+      updatePinnedPosition();
+
+      const wrapperRect = leftWrapper.getBoundingClientRect();
+      const triggerLine = window.innerHeight * 0.42;
+      let currentActive = 0;
+
+      cards.forEach((card, idx) => {
+        const rect = card.getBoundingClientRect();
+        if (rect.top <= triggerLine) {
+          currentActive = idx;
+        }
+      });
+
+      if (wrapperRect.bottom <= window.innerHeight * 0.65) {
+        currentActive = cards.length - 1;
+      }
+
+      setActiveNav(currentActive);
+    };
+
+    window.addEventListener("scroll", updateActiveCardOnScroll, { passive: true });
+    window.addEventListener("resize", updateActiveCardOnScroll, { passive: true });
+    updateActiveCardOnScroll();
+
+    navButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const targetId = btn.getAttribute("data-target");
+        const targetEl = targetId ? document.getElementById(targetId) : null;
+        if (targetEl) {
+          const targetTop = targetEl.getBoundingClientRect().top + window.scrollY - TOP_OFFSET;
+          window.scrollTo({ top: targetTop, behavior: "smooth" });
+        }
+      });
+    });
   }
 
-  .marquee-track {
-    animation: channel-marquee 34s linear infinite;
-    will-change: transform;
-  }
-
-  .marquee-track:has(.channel-card:hover),
-  .marquee-track:has(.channel-card:focus-visible) {
-    animation-play-state: paused;
-  }
-
-  .channel-card:hover .channel-card-shell,
-  .channel-card:focus-visible .channel-card-shell {
-    background-image: none;
-    background-color: transparent;
-    border-color: transparent;
-    box-shadow: none;
-  }
-
-  .channel-card:hover .channel-card-content,
-  .channel-card:focus-visible .channel-card-content {
-    opacity: 0;
-  }
-
-  .channel-card:hover .channel-card-logo,
-  .channel-card:focus-visible .channel-card-logo {
-    opacity: 1;
-    transform: scale(1);
-  }
-
-  .channel-card:hover .channel-action-btn,
-  .channel-card:focus-visible .channel-action-btn {
-    border-color: #5585A6;
-    background-color: #5585A6;
-    color: #ffffff;
-  }
-
-  .channel-card:hover .channel-action-btn svg,
-  .channel-card:focus-visible .channel-action-btn svg {
-    transform: translateX(2px);
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .marquee-track {
-      animation: none;
-    }
-  }
-</style>
+  initKanalLayananSticky();
+  document.addEventListener("astro:page-load", initKanalLayananSticky);
+</script>
